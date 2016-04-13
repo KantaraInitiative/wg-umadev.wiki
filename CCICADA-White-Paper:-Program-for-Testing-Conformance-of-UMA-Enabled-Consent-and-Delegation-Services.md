@@ -22,21 +22,20 @@ tbs
 
 Existing solution elements...
 
-## Success Criteria
-
-Description of criteria...
-
-## Future Work
-
-Description of potential future work...
-
 ## [For the PID] Solution Phases and Budget Proposal
 
 tbs
 
 ### Phase 1: Viability
 
-tbs
+tbs:
+* Is the tech feasible?
+* Is there interest from the market?
+* Is there a clearly articulated technology transition strategy?
+* Can the team walk the talk by getting to a minimum viable product
+(MVP)?
+* Pending go/no-go, move to Phase 2; If not, project will be shelved &
+resources re-allocated.
 
 ### Phase 2: Execution
 
