@@ -1,26 +1,26 @@
 # CCICADA White Paper: Program for Testing Conformance of UMA-Enabled Consent and Delegation Services
 
-Introduction...
+Introduction: User experience incorporating security, privacy, and informed consent
 
-## Assumptions
+## Hypothesis
 
-Assumptions...
+tbs
 
-## The Problem
+### Existing Solution Elements Demonstrating Feasibility
 
-Description of the problem...
+tbs
 
-## Proposed Solution
+### Demonstrated Market Demand for the Solution
 
-Proposed solution...
+tbs
+
+### Alternatives to the Proposed Solution
+
+tbs
 
 ### Solution Elements That Already Exist
 
 Existing solution elements...
-
-### About the UMA Developer Resources Work Group
-
-Description of the WG...
 
 ## Success Criteria
 
@@ -29,3 +29,19 @@ Description of criteria...
 ## Future Work
 
 Description of potential future work...
+
+## [For the PID] Solution Phases and Budget Proposal
+
+tbs
+
+### Phase 1: Viability
+
+tbs
+
+### Phase 2: Execution
+
+tbs
+
+### Phase 3: Transition to Commercialization
+
+tbs
